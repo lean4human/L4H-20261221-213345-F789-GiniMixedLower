@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At a pure product state in dimension two the maximum norm is one and the lower bound is zero. A two-dimensional Bell state reaches maximum norm two and lower bound one.",
+      "clause": "giniMixedLower",
+      "conclusion": "The maximum of the two norms enters the same lower-bound function against the convex roof, with the inequality pointing from the lower bound to the measure.",
+      "definitions": "The smaller Gram matrix supplies squared Schmidt amplitudes. The ordered pair difference sum counts each unordered pair twice. The convex roof takes the infimum over normalized finite ensembles, and each trace norm sums square roots of Gram eigenvalues.",
+      "dependencies": "Equations 28 through 36 use equality of the pure norms, convexity and monotonicity of the scalar function, and the triangle inequality. Passing to the infimum preserves the comparison for every decomposition.",
+      "hypotheses": "Trace one and positive semidefiniteness supply a normalized spectral ensemble. The partial transpose preserves trace, so its norm is at least one. Both ensemble-average norms are bounded above by the smaller local dimension.",
+      "nonvacuity": "Every admitted dimension pair includes pure product densities, and their one-term decompositions show that the ensemble set need not be empty.",
+      "quantifiers": "Theorem 3 ranges over arbitrary local dimensions at least two and positive semidefinite bipartite density matrices of trace one.",
+      "scope_and_credit": "Yang, Xu, Fei and Luo prove the mixed-state inequality in Theorem 3 on pages five and six of the assigned edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d24aa71b6b74139eceb86e273ed9b3af58f2cf4eb9eef6eba08c571074c50773",
+  "repository": "lean4human/L4H-20261221-213345-F789-GiniMixedLower",
+  "reviewer_operation": "site-review-8JKWcPqMZR7b2egu0iKTUAt9m1DtXSk3gsGLjf3JLBg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Theorem 3 ranges over arbitrary local dimensions at least two and positive semidefinite bipartite density matrices of trace one. The smaller Gram matrix supplies squared Schmidt amplitudes. The ordered pair difference sum counts each unordered pair twice. The convex roof takes the infimum over normalized finite ensembles, and each trace norm sums square roots of Gram eigenvalues. Trace one and positive semidefiniteness supply a normalized spectral ensemble. The partial transpose preserves trace, so its norm is at least one. Both ensemble-average norms are bounded above by the smaller local dimension. The maximum of the two norms enters the same lower-bound function against the convex roof, with the inequality pointing from the lower bound to the measure. At a pure product state in dimension two the maximum norm is one and the lower bound is zero. A two-dimensional Bell state reaches maximum norm two and lower bound one.",
+  "source_digest": "6fc129967d06b4d7e275de6ccad8aaa41de4bdd83cb5b257a16a76f85adc3676",
+  "target_id": "proposition"
+}

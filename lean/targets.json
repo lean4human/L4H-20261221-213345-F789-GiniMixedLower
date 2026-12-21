@@ -9,5 +9,36 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-213345-F789-GiniMixedLower",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a1b587e4b8a53a047baf5f7e276dbfa2026a60d225c0aaf465353007d3a3159b",
+      "source": {
+        "revision": "eebcc60627efd0d6c5b25a00ab0bf685788e6ecc",
+        "path": "README.md",
+        "sha256": "6fc129967d06b4d7e275de6ccad8aaa41de4bdd83cb5b257a16a76f85adc3676",
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 5, Section III, Theorem 3 and Equation 18, proof on pages 5–6",
+        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every bipartite density matrix $\\rho$ with $d=\\min(d_A,d_B)\\ge2$, $E_G(\\rho)\\ge1-\\sqrt{1-((\\max\\{\\|\\rho^{T_A}\\|_1,\\|R(\\rho)\\|_1\\}-1)/(d-1))^2}$.",
+          "title": "Trace-norm lower bound for Gini-Uniformity entanglement",
+          "value": "The finite matrix model uses an actual partial transpose and realignment, their singular-value trace norms, and the complete mixed-state convex roof. The proof on pages five and six treats pure states and then averages arbitrary optimal decompositions."
+        },
+        "zh": {
+          "statement": "对任意双体密度矩阵 $\\rho$，设 $d=\\min(d_A,d_B)\\ge2$，则 $E_G(\\rho)\\ge1-\\sqrt{1-((\\max\\{\\|\\rho^{T_A}\\|_1,\\|R(\\rho)\\|_1\\}-1)/(d-1))^2}$.",
+          "title": "Gini-Uniformity 纠缠的迹范数下界",
+          "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
+        }
+      }
+    }
+  }
 }

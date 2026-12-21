@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "a1b587e4b8a53a047baf5f7e276dbfa2026a60d225c0aaf465353007d3a3159b",
-      "source": {
-        "revision": "eebcc60627efd0d6c5b25a00ab0bf685788e6ecc",
-        "path": "README.md",
-        "sha256": "6fc129967d06b4d7e275de6ccad8aaa41de4bdd83cb5b257a16a76f85adc3676",
-        "authors": [
-          "Xue Yang",
-          "Yun-Tong Xu",
-          "Shao-Ming Fei",
-          "Ming-Xing Luo"
-        ],
-        "locator": "Page 5, Section III, Theorem 3 and Equation 18, proof on pages 5–6",
-        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula."
-      },
       "reading": {
         "en": {
           "statement": "For every bipartite density matrix $\\rho$ with $d=\\min(d_A,d_B)\\ge2$, $E_G(\\rho)\\ge1-\\sqrt{1-((\\max\\{\\|\\rho^{T_A}\\|_1,\\|R(\\rho)\\|_1\\}-1)/(d-1))^2}$.",
@@ -38,7 +23,46 @@
           "title": "Gini-Uniformity 纠缠的迹范数下界",
           "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All normalized inputs in the stated finite dimensions, including zero Schmidt coefficients and rank-deficient states, are included. The denominator is positive by the dimension hypotheses.",
+        "correspondence": {
+          "conclusion": "For every bipartite density matrix $\\rho$ with $d=\\min(d_A,d_B)\\ge2$, $E_G(\\rho)\\ge1-\\sqrt{1-((\\max\\{\\|\\rho^{T_A}\\|_1,\\|R(\\rho)\\|_1\\}-1)/(d-1))^2}$.",
+          "correspondence": "The finite matrix model uses an actual partial transpose and realignment, their singular-value trace norms, and the complete mixed-state convex roof. The proof on pages five and six treats pure states and then averages arbitrary optimal decompositions.",
+          "definitions": "Both local dimensions are at least two. A normalized coefficient matrix specifies a pure branch. Its Gini value is one minus half the ordered sum of spectral absolute differences divided by the smaller local dimension minus one. The mixed value is the infimum over all finite pure-state ensembles reconstructing the density matrix. The trace norm is the sum of singular values.",
+          "hypotheses": "Both local dimensions are at least two. A normalized coefficient matrix specifies a pure branch. Its Gini value is one minus half the ordered sum of spectral absolute differences divided by the smaller local dimension minus one. The mixed value is the infimum over all finite pure-state ensembles reconstructing the density matrix. The trace norm is the sum of singular values.",
+          "reviewer": "site-review-8JKWcPqMZR7b2egu0iKTUAt9m1DtXSk3gsGLjf3JLBg",
+          "scope": "Page 5, Section III, Theorem 3 and Equation 18, proof on pages 5–6",
+          "source_statement": "For every bipartite density matrix $\\rho$ with $d=\\min(d_A,d_B)\\ge2$, $E_G(\\rho)\\ge1-\\sqrt{1-((\\max\\{\\|\\rho^{T_A}\\|_1,\\|R(\\rho)\\|_1\\}-1)/(d-1))^2}$."
+        },
+        "dependencies": "Mathlib finite matrices, real square roots, finite sums and the spectrum of Hermitian matrices as applicable.",
+        "domains": "Both local dimensions are at least two. A normalized coefficient matrix specifies a pure branch. Its Gini value is one minus half the ordered sum of spectral absolute differences divided by the smaller local dimension minus one. The mixed value is the infimum over all finite pure-state ensembles reconstructing the density matrix. The trace norm is the sum of singular values.",
+        "evidence": {
+          "audit_sha256": "e5deb5785b8b6432551aea39a20a6a05972cff5de02381f2c63e716912eda7f2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d24aa71b6b74139eceb86e273ed9b3af58f2cf4eb9eef6eba08c571074c50773"
+        },
+        "nonvacuity": "A normalized computational product state supplies an admissible branch; ordinary pure-state decompositions provide valid density matrices.",
+        "preparer": "site-publication-eebcc60627efd0d6c5b25a00ab0bf685788e6ecc",
+        "reviewer": "site-review-8JKWcPqMZR7b2egu0iKTUAt9m1DtXSk3gsGLjf3JLBg",
+        "source_sha256": "6fc129967d06b4d7e275de6ccad8aaa41de4bdd83cb5b257a16a76f85adc3676",
+        "target_digest": "a1b587e4b8a53a047baf5f7e276dbfa2026a60d225c0aaf465353007d3a3159b"
+      },
+      "source": {
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 5, Section III, Theorem 3 and Equation 18, proof on pages 5–6",
+        "path": "README.md",
+        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula.",
+        "revision": "eebcc60627efd0d6c5b25a00ab0bf685788e6ecc",
+        "sha256": "6fc129967d06b4d7e275de6ccad8aaa41de4bdd83cb5b257a16a76f85adc3676"
+      },
+      "state": "ready",
+      "target_digest": "a1b587e4b8a53a047baf5f7e276dbfa2026a60d225c0aaf465353007d3a3159b"
     }
   }
 }
